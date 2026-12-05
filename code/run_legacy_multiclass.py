@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
 """Restore the published limited-label settings for added temporal encoders.
 
-The published 1%/5% all-class draws were not retained. We save new, nested,
-uniform draws from the full retained source and reuse the retained test indices.
-This follows the declared sampling rule but is NOT an exact reconstruction of
-historical partitions. Overlap and test-AUC checkpoint selection are recorded.
 """
 import argparse
 import os
